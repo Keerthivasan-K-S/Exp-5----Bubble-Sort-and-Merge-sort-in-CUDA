@@ -332,6 +332,4 @@ int main() {
 
 
 ## RESULT:
-## RESULT:
-## RESULT:
 Thus, Bubble Sort and Merge Sort were implemented and tested on the GPU using CUDA for 10,000 elements. GPU Bubble Sort ran in **1.56 ms** compared to **302.00 ms** on the CPU, while GPU Merge Sort took **385.28 ms** against **1.98 ms** on the CPU. Although parallelizing Bubble Sort speeds it up noticeably here, it struggles with large datasets due to $O(n^2)$ comparisons and synchronization delays. On the other hand, GPU Merge Sort is slowed down by data transfer overhead between the CPU and GPU, extra $O(n)$ memory usage, and lower thread efficiency during the final merge stages.
